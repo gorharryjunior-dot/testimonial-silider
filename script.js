@@ -1,0 +1,1 @@
+const reviews=[['This website made our work easier.','— Alex'],['A clean and simple experience.','— Sam'],['Very useful for my daily projects.','— Jordan']];let i=0;function show(){quote.textContent='“'+reviews[i][0]+'”';author.textContent=reviews[i][1];}next.onclick=()=>{i=(i+1)%reviews.length;show();};prev.onclick=()=>{i=(i+reviews.length-1)%reviews.length;show();};show();
